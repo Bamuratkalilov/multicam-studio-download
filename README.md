@@ -2,6 +2,17 @@
 
 Record with several cameras (phones or USB), switch live, and edit with AI tools — on your Mac or Windows PC.
 
+## ⭐ Mac: easiest install (no warning)
+
+1. Open the **Terminal** app (press ⌘ Space, type *Terminal*, press Enter).
+2. Paste this line and press **Enter**:
+
+```
+curl -fsSL https://raw.githubusercontent.com/Bamuratkalilov/multicam-studio-download/main/install.sh | bash
+```
+
+It downloads the newest Multicam Studio, puts it in **Applications** and opens it — without the *"developer cannot be verified"* warning. Run the same line again any time to update.
+
 ## ⬇ Download
 
 Open the **[latest release](https://github.com/Bamuratkalilov/multicam-studio-download/releases/latest)** and download:
