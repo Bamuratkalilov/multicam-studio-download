@@ -1,14 +1,15 @@
 # Multicam Studio — download
 
-Record with several cameras (phones or USB), switch live, and edit with AI tools — on your Mac.
+Record with several cameras (phones or USB), switch live, and edit with AI tools — on your Mac or Windows PC.
 
 ## ⬇ Download
 
-**[Download Multicam Studio for Mac](https://github.com/Bamuratkalilov/multicam-studio-download/releases/latest)** — open the latest release and download the `.dmg` file.
+Open the **[latest release](https://github.com/Bamuratkalilov/multicam-studio-download/releases/latest)** and download:
 
-Works on Mac (Intel; also runs on Apple Silicon through Rosetta).
+- **Mac:** `Multicam-Studio-…-mac-x64.dmg` (Intel; also runs on Apple Silicon through Rosetta)
+- **Windows 10/11:** `Multicam-Studio-…-win-x64-setup.exe`
 
-## Install
+## Install on Mac
 
 1. Open the downloaded `.dmg` file.
 2. Drag **Multicam Studio** into **Applications**.
@@ -25,6 +26,13 @@ Works on Mac (Intel; also runs on Apple Silicon through Rosetta).
    Then open Multicam Studio normally.
 
 You only need to do this once (and again after installing a new version).
+
+## Install on Windows
+
+1. Run the downloaded `…-win-x64-setup.exe`.
+2. Windows may show *"Windows protected your PC"*. This is normal for free apps without a paid certificate. Click **More info → Run anyway**.
+3. Follow the installer. A **Multicam Studio** shortcut is added to the Desktop and Start menu.
+4. The first time you open it, Windows Firewall may ask about network access. Click **Allow** — phones need it to connect as cameras.
 
 ## AI features
 
