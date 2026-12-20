@@ -11,13 +11,16 @@ Record with several cameras (phones or USB), switch live, and edit with AI tools
 curl -fsSL https://raw.githubusercontent.com/Bamuratkalilov/multicam-studio-download/main/install.sh | bash
 ```
 
-It downloads the newest Multicam Studio, puts it in **Applications** and opens it — without the *"developer cannot be verified"* warning. Run the same line again any time to update.
+It finds out which Mac you have (M chip or Intel), downloads the right Multicam Studio, puts it in **Applications** and opens it — without the *"developer cannot be verified"* warning. Run the same line again any time to update.
 
 ## ⬇ Download
 
 Open the **[latest release](https://github.com/Bamuratkalilov/multicam-studio-download/releases/latest)** and download:
 
-- **Mac:** `Multicam-Studio-…-mac-x64.dmg` (Intel; also runs on Apple Silicon through Rosetta)
+- **Mac with M chip (M1, M2, M3, M4):** `Multicam-Studio-…-mac-arm64.dmg`
+- **Mac with Intel chip:** `Multicam-Studio-…-mac-x64.dmg`
+
+  Not sure? Click the Apple menu → **About This Mac** and look at *Chip* (Apple M…) or *Processor* (Intel).
 - **Windows 10/11:** `Multicam-Studio-…-win-x64-setup.exe`
 
 ## Install on Mac
