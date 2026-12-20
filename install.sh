@@ -23,6 +23,8 @@ curl -fL --progress-bar -o "$TMP/mcs.dmg" "$URL"
 echo "→ Installing into $DEST…"
 MNT=$(hdiutil attach -nobrowse -readonly -mountrandom "$TMP" "$TMP/mcs.dmg" | tail -1 | awk -F'\t' '{print $NF}')
 osascript -e 'tell application "Multicam Studio" to quit' >/dev/null 2>&1 || true
+# wait until the old app and its studio server have really closed (max ~40 s)
+for i in $(seq 1 80); do pgrep -f "$DEST/$APP/Contents/" >/dev/null || break; sleep 0.5; done
 sleep 1
 rm -rf "$DEST/$APP"
 ditto "$MNT/$APP" "$DEST/$APP"
